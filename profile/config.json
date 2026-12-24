@@ -1,0 +1,67 @@
+{
+  "username": "nghiaphamhb",
+  "name": "PHAM",
+  "role": "",
+  "location": "St. Petersburg, Russia",
+  "photo": {
+    "file": "avatar.png",
+    "crop": { "left": 394, "top": 289, "size": 122 }
+  },
+  "about": [
+    { "message": "building Ruvie-Agent, an AI agent for company work", "date": "today" },
+    { "message": "started coding at ITMO University", "date": "2023" }
+  ],
+  "stack": {
+    "show": false,
+    "items": [
+      "JavaScript", "TypeScript", "Python", "Java", "React", "Redux", "Vite", "Node.js",
+      "Spring", "Socket.io", "PostgreSQL", "MongoDB", "Docker", "Git", "n8n", "Jest"
+    ]
+  },
+  "hideLanguages": ["Jupyter Notebook"],
+  "projects": [
+    {
+      "name": "Ruvie-Agent",
+      "url": "https://github.com/nghiaphamhb/Ruvie-Agent",
+      "description": "AI agent for company work",
+      "language": "Python",
+      "tags": ["agentic-ai", "mcp", "rag"]
+    },
+    {
+      "name": "SoloLeaf",
+      "url": "https://github.com/nghiaphamhb/SoloLeaf",
+      "description": "Full stack food ordering web app",
+      "language": "JavaScript",
+      "tags": ["react", "microservices", "stripe"]
+    },
+    {
+      "name": "Lotus-Neva-e-commercence",
+      "url": "https://github.com/nghiaphamhb/Lotus-Neva-e-commercence",
+      "description": "E-commerce web app",
+      "language": "TypeScript",
+      "tags": ["e-commerce", "web"]
+    },
+    {
+      "name": "ChatRealTime_182",
+      "url": "https://github.com/nghiaphamhb/ChatRealTime_182",
+      "description": "Real-time chat app made by members of room 182",
+      "language": "JavaScript",
+      "tags": ["chat", "realtime"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/nghiaphamhb" },
+    { "label": "Telegram", "icon": "telegram", "url": "https://t.me/chiecladoncoi" },
+    { "label": "Email", "icon": "email", "url": "mailto:phamdangtrungnghia@gmail.com" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FEF8EC", "border": "#EFDDBC", "text": "#231504", "muted": "#7A6444",
+      "squares": ["#F6E8CE", "#FFD688", "#FBAA2E", "#CC6A00", "#7F3D00"]
+    },
+    "dark": {
+      "card": "#140E06", "border": "#33240F", "text": "#FEF6E6", "muted": "#B09A78",
+      "squares": ["#261A0B", "#5A390A", "#A4640B", "#F59A0B", "#FFCF5C"]
+    }
+  }
+}

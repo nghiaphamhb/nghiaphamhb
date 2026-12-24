@@ -1,0 +1,20 @@
+{
+  "name": "nghiaphamhb-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node profile/check.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "jetbrains-mono": "1.0.6",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "saxes": "6.0.0"
+  }
+}
