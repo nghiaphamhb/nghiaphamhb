@@ -5,7 +5,7 @@
   "location": "St. Petersburg, Russia",
   "photo": {
     "file": "avatar.png",
-    "crop": { "left": 394, "top": 289, "size": 122 }
+    "crop": { "left": 0, "top": 0, "size": 106 }
   },
   "about": [
     { "message": "building Ruvie-Agent, an AI agent for company work", "date": "today" },
@@ -21,25 +21,18 @@
   "hideLanguages": ["Jupyter Notebook"],
   "projects": [
     {
-      "name": "Ruvie-Agent",
-      "url": "https://github.com/nghiaphamhb/Ruvie-Agent",
-      "description": "AI agent for company work",
-      "language": "Python",
-      "tags": ["agentic-ai", "mcp", "rag"]
-    },
-    {
-      "name": "SoloLeaf",
-      "url": "https://github.com/nghiaphamhb/SoloLeaf",
-      "description": "Full stack food ordering web app",
-      "language": "JavaScript",
-      "tags": ["react", "microservices", "stripe"]
-    },
-    {
-      "name": "Lotus-Neva-e-commercence",
-      "url": "https://github.com/nghiaphamhb/Lotus-Neva-e-commercence",
-      "description": "E-commerce web app",
+      "name": "hawk.workers",
+      "url": "https://github.com/codex-team/hawk.workers",
+      "description": "Background workers of the open-source Hawk error tracker",
       "language": "TypeScript",
-      "tags": ["e-commerce", "web"]
+      "tags": ["open-source", "rabbitmq"]
+    },
+    {
+      "name": "web-itmo-match",
+      "url": "https://github.com/egorikdo/web-itmo-match",
+      "description": "Team web app to vote in a room and find a match",
+      "language": "JavaScript",
+      "tags": ["react", "express", "postgresql"]
     },
     {
       "name": "ChatRealTime_182",
@@ -47,6 +40,13 @@
       "description": "Real-time chat app made by members of room 182",
       "language": "JavaScript",
       "tags": ["chat", "realtime"]
+    },
+    {
+      "name": "Ruvie-Agent",
+      "url": "https://github.com/nghiaphamhb/Ruvie-Agent",
+      "description": "AI agent for company work",
+      "language": "Python",
+      "tags": ["agentic-ai", "mcp", "rag"]
     }
   ],
   "links": [

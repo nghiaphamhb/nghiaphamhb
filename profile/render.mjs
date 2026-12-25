@@ -244,13 +244,21 @@ async function readFace() {
   const SCALE = 8;
   const S = N * SCALE;
   const { file, crop } = cfg.photo;
-  const px = await sharp(path.join(HERE, file))
+  const rgba = await sharp(path.join(HERE, file))
     .extract({ left: crop.left, top: crop.top, width: crop.size, height: crop.size })
     .resize(S, S, { kernel: 'cubic' })
-    .removeAlpha()
     .toColourspace('srgb')
+    .ensureAlpha()
     .raw()
     .toBuffer();
+  const px = new Uint8Array(S * S * 3);
+  // A photo with a transparent background says itself where the person is.
+  const opaque = new Uint8Array(S * S);
+  for (let i = 0; i < S * S; i++) {
+    px.set(rgba.subarray(i * 4, i * 4 + 3), i * 3);
+    opaque[i] = rgba[i * 4 + 3] > 127 ? 1 : 0;
+  }
+  const cutout = opaque.includes(0);
   const luma = new Float32Array(S * S);
   for (let i = 0; i < S * S; i++) luma[i] = 0.2126 * px[i * 3] + 0.7152 * px[i * 3 + 1] + 0.0722 * px[i * 3 + 2];
 
@@ -281,7 +289,7 @@ async function readFace() {
     }
     return { seen, size };
   };
-  // The portrait has a dark outline: flood the background from the top and the sides up to it,
+  // Without transparency, the portrait needs a dark outline: flood the background from the top and the sides up to it,
   // and never into skin, where the outline can be too thin to stop it.
   const edge = [];
   for (let i = 0; i < S; i++) edge.push(i, i * S, i * S + S - 1);
@@ -289,7 +297,8 @@ async function readFace() {
   // Then keep only the biggest remaining shape, which drops stray dark leaves and bushes.
   const done = new Uint8Array(S * S);
   let person = { size: 0, seen: done };
-  for (let i = 0; i < S * S; i++) {
+  if (cutout) person = { size: S * S, seen: opaque };
+  for (let i = 0; !cutout && i < S * S; i++) {
     if (background[i] || done[i]) continue;
     const shape = fill([i], (j) => !background[j]);
     shape.seen.forEach((v, j) => v && (done[j] = 1));

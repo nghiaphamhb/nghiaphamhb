@@ -22,13 +22,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nghiaphamhb/Ruvie-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ruvie-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ruvie-agent-light.svg"><img src="profile/cards/project-ruvie-agent-light.svg" width="49%" alt="Ruvie-Agent: AI agent for company work (Python)"></picture></a>
-  <a href="https://github.com/nghiaphamhb/SoloLeaf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-sololeaf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-sololeaf-light.svg"><img src="profile/cards/project-sololeaf-light.svg" width="49%" alt="SoloLeaf: Full stack food ordering web app (JavaScript)"></picture></a>
+  <a href="https://github.com/codex-team/hawk.workers"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-hawk-workers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-hawk-workers-light.svg"><img src="profile/cards/project-hawk-workers-light.svg" width="49%" alt="hawk.workers: Background workers of the open-source Hawk error tracker (TypeScript)"></picture></a>
+  <a href="https://github.com/egorikdo/web-itmo-match"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-web-itmo-match-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-web-itmo-match-light.svg"><img src="profile/cards/project-web-itmo-match-light.svg" width="49%" alt="web-itmo-match: Team web app to vote in a room and find a match (JavaScript)"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nghiaphamhb/Lotus-Neva-e-commercence"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lotus-neva-e-commercence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-lotus-neva-e-commercence-light.svg"><img src="profile/cards/project-lotus-neva-e-commercence-light.svg" width="49%" alt="Lotus-Neva-e-commercence: E-commerce web app (TypeScript)"></picture></a>
   <a href="https://github.com/nghiaphamhb/ChatRealTime_182"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-chatrealtime-182-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-chatrealtime-182-light.svg"><img src="profile/cards/project-chatrealtime-182-light.svg" width="49%" alt="ChatRealTime_182: Real-time chat app made by members of room 182 (JavaScript)"></picture></a>
+  <a href="https://github.com/nghiaphamhb/Ruvie-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ruvie-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ruvie-agent-light.svg"><img src="profile/cards/project-ruvie-agent-light.svg" width="49%" alt="Ruvie-Agent: AI agent for company work (Python)"></picture></a>
 </p>
 
 <p align="center">
